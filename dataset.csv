@@ -1,0 +1,27 @@
+﻿order_id,customer_name,product_category,region,quantity,revenue,discount,profit,is_premium,order_date
+1001,Noa Mizrahi,Home & Garden,South,7,1319.6,0.21,197.69,True,2026-06-27
+1002,Eli Ben-David,Home & Garden,South,9,1834.17,0.04,359.39,False,2026-05-31
+1003,Amit Peretz,Clothing,North,8,1707.58,0.18,370.47,True,2026-06-08
+1004,Eli Ben-David,Books,South,5,926.43,,149.83,False,2026-02-11
+1005,Eli Ben-David,Books,South,2,236.05,0.06,6.58,False,2026-04-09
+1006,Dana Levi,Home & Garden,Center,5,773.1,0.28,44.17,False,2026-01-07
+1007,Amit Peretz,Books,North,8,1354.24,0.18,192.52,False,2026-05-24
+1008,Amit Peretz,Books,Center,9,1348.55,0.21,167.05,False,2026-03-31
+1009,Amit Peretz,Electronics,Center,9,1203.03,0.26,39.78,False,2026-04-22
+1010,Eli Ben-David,Home & Garden,Center,1,585.71,0.19,153.97,True,2026-03-01
+1011,Noa Mizrahi,Sports,Center,9,,0.09,233.83,False,2026-04-23
+1012,Amit Peretz,Home & Garden,Center,7,796.71,0.03,185.86,False,2026-01-02
+1013,Eli Ben-David,Sports,Center,9,1944.84,0.14,390.96,False,2026-05-09
+1014,Dana Levi,Electronics,Center,8,1705.38,0.07,313.93,True,2026-02-17
+1015,Noa Mizrahi,Clothing,North,1,1457.37,0.12,238.98,True,2026-05-20
+1016,Dana Levi,Books,South,8,510.17,0.26,84.09,False,2026-07-16
+1017,Noa Mizrahi,Electronics,Center,8,549.33,0.1,106.65,False,2026-02-06
+1018,Eli Ben-David,Books,Center,3,128.85,0.04,,True,2026-06-09
+1019,Yossi Cohen,Clothing,Center,1,1435.79,0.11,275.97,True,2026-01-09
+1020,Noa Mizrahi,Clothing,Center,8,266.24,0.27,18.55,False,2026-04-09
+1021,Dana Levi,Electronics,Center,3,906.71,0.08,262.08,False,2026-05-27
+1022,Eli Ben-David,Clothing,Center,3,443.35,0.19,122.01,False,2026-02-17
+1023,Noa Mizrahi,Sports,South,1,1796.74,0.0,324.25,False,2026-07-27
+1024,Yossi Cohen,Clothing,South,5,976.97,0.11,264.53,False,2026-05-11
+1025,Yossi Cohen,Books,Center,7,1148.39,0.09,343.36,False,2026-05-28
+1006,Dana Levi,Home & Garden,Center,5,773.1,0.28,44.17,False,2026-01-07
