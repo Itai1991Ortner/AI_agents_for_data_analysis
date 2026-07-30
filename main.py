@@ -10,35 +10,41 @@ from plan_validator import validate_execution_plan
 def main():
  
     
-    
+    MAX_ITERATIONS=3
     #print("Current directory:", os.getcwd())
     #print("Files:", os.listdir())
 
     df = pd.read_csv("AI_agents_for_data_analysis/dataset.csv")
-    user_request = input("What would you like to analyze? ")
-
-    execution_plan = plan(user_request)
-
-    print(execution_plan)
-   
-    validator=validate_execution_plan(execution_plan,df)
-    if validator['is_valid']==False:
-        print(validator['error'])
-        return 
     
+    for _ in range(MAX_ITERATIONS):
+        user_request = input("What would you like to analyze? ")
 
-    route = route_request(execution_plan, df)
+        try:
+            
+            execution_plan = plan(user_request)
+            #print(execution_plan)
 
-    result = route["skill"](**route["arguments"])
+            validation = validate_execution_plan(execution_plan,df)
 
-    answer = generate_answer(
-        user_request=user_request,
-        execution_plan=execution_plan,
-        analysis_result=result
-    )
+            if not validation["is_valid"]:
+                print(validation["error"])
+                continue
 
-    print(answer)
+            
+            route = route_request(execution_plan,df)
+            
+            analysis_result = route["skill"](**route["arguments"])
+            answer = generate_answer(user_request, analysis_result)
+
+            print(answer)
+
+        except Exception as e:
+            print(f"Unexpected error: {e}")
+            continue
    
 
 if __name__ == "__main__":
     main()
+
+
+    

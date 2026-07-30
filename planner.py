@@ -18,7 +18,7 @@ Available skills:
 - statistics
 - data_quality
 - correlation
-- filtering
+- filter
 - group_by
 
 Return ONLY a valid JSON object.
@@ -26,6 +26,35 @@ Return ONLY a valid JSON object.
     "skill":"correlation",
     "column1":"...",
     "column2":"..."
+
+
+    Filter:
+{
+  "skill": "filter",
+  "column": "...",
+  "operator": ">",
+  "value": 100
+}
+
+Group By:
+{
+  "skill": "group_by",
+  "group_column": "category",
+  "value_column": "revenue",
+  "aggregation": "sum"
+}
+Statistics:
+{
+  "skill": "statistics",
+  "column": "revenue"
+}
+
+Data Quality:
+{
+  "skill": "data_quality"
+}
+
+
 }
 
 Do not explain.
