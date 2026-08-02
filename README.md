@@ -68,6 +68,7 @@ Answer Generator
 - Aggregation
 - Filtering
 - Correlation Analysis
+- Visualization (Plotting)
 
 ### Tools
 
@@ -78,6 +79,7 @@ Answer Generator
 - Group-by aggregations
 - Dataset filtering
 - Correlation calculation
+- Plot generation (histogram, count plot, box plot, scatter plot)
 
 ### Answer Generator
 
@@ -89,6 +91,8 @@ Answer Generator
 
 - Python
 - Pandas
+- Matplotlib
+- Seaborn
 - OpenAI API
 - Modular AI Agent Architecture
 
@@ -112,9 +116,10 @@ Natural Language
 
 - Improve Answer Generator prompts
 - Support more complex analytical requests
-- Add visualization capabilities
 - Improve planning robustness
 - Expand supported Skills
+- Support saving multiple plots instead of overwriting a single file
+- Add support for two-categorical-column visualizations (currently raises an error)
 
 ---
 
