@@ -1,10 +1,11 @@
 
 REQUIRED_PARAMETERS = {
-    "filter": {"required":["column", "operator", "value"], "df_columns_parameters":['column']} ,
-    "aggregation": {"required":["group_column", "value_column", "metric"],"df_columns_parameters":["group_column", "value_column"]},
-    "correlation": {"required":["column1", "column2"],"df_columns_parameters":["column1", "column2"]},
-    "statistics": {"required":["column"],"df_columns_parameters":["column"]},
-    "quality": {"required":[],"df_columns_parameters":[]}
+    "filter": {"required":["column", "operator", "value"], "df_columns_parameters":['column'], "optional_df_columns_parameters": []} ,
+    "aggregation": {"required":["group_column", "value_column", "metric"],"df_columns_parameters":["group_column", "value_column"], "optional_df_columns_parameters": []},
+    "correlation": {"required":["column1", "column2"],"df_columns_parameters":["column1", "column2"], "optional_df_columns_parameters": []},
+    "statistics": {"required":["column"],"df_columns_parameters":["column"], "optional_df_columns_parameters": []},
+    "quality": {"required":[],"df_columns_parameters":[], "optional_df_columns_parameters": []},
+    "plot": {"required":["column1"],"df_columns_parameters":["column1"], "optional_df_columns_parameters": ["column2"]}
 }
     
 
@@ -48,7 +49,17 @@ def validate_execution_plan(execution_plan,df):
             "is_valid": False,
             "error": f"Column does not exist: {column_name}"
         }
-         
+
+    for param in required_parameters['optional_df_columns_parameters']:
+        if param in execution_plan:
+            column_name = execution_plan[param]
+
+            if column_name not in df.columns:
+                return {
+                "is_valid": False,
+                "error": f"Column does not exist: {column_name}"
+            }
+
     return {
         "is_valid": True,
         "error": None

@@ -2,7 +2,8 @@ from skills.analyze_data_quality import analyze_data_quality
 from skills.basic_stats import analyze_basic_statistics
 from skills.group_aggregate import analyze_grouped_data
 from skills.filter_data import analyze_filtered_data
-from skills.analyze_correlation import analyze_correlation 
+from skills.analyze_correlation import analyze_correlation
+from skills.analyze_plot import analyze_plot
 
 def route_request(execution_plan,df):
     
@@ -49,6 +50,16 @@ def route_request(execution_plan,df):
                 "df": df,
                 "column1": execution_plan["column1"],
                 "column2": execution_plan["column2"]
+            }
+        }
+
+    if skill_name == "plot":
+        return {
+            "skill": analyze_plot,
+            "arguments": {
+                "df": df,
+                "column1": execution_plan["column1"],
+                "column2": execution_plan.get("column2")
             }
         }
 

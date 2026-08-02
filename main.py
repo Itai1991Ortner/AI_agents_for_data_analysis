@@ -32,11 +32,19 @@ def main():
 
             
             route = route_request(execution_plan,df)
-            
+
             analysis_result = route["skill"](**route["arguments"])
             answer = generate_answer(user_request, analysis_result)
 
             print(answer)
+
+            if analysis_result.get("analysis_type") == "plot":
+                plot_path = analysis_result["result"]["path"]
+                print(f"Plot saved to: {plot_path}")
+                try:
+                    os.startfile(plot_path)
+                except AttributeError:
+                    pass  # os.startfile only exists on Windows
 
         except Exception as e:
             print(f"Unexpected error: {e}")

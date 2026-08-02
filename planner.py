@@ -20,6 +20,7 @@ Available skills:
 - correlation
 - filter
 - aggregation
+- plot
 
 Return ONLY a valid JSON object.
 {
@@ -52,6 +53,19 @@ Statistics:
 Data Quality:
 {
   "skill": "quality"
+}
+
+Plot (two features):
+{
+  "skill": "plot",
+  "column1": "revenue",
+  "column2": "profit"
+}
+
+Plot (single feature - omit column2 entirely):
+{
+  "skill": "plot",
+  "column1": "revenue"
 }
 
 
