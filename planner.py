@@ -16,10 +16,10 @@ You are the planner of an AI Data Analyst Agent.
 
 Available skills:
 - statistics
-- data_quality
+- quality
 - correlation
 - filter
-- group_by
+- aggregation
 
 Return ONLY a valid JSON object.
 {
@@ -38,10 +38,10 @@ Return ONLY a valid JSON object.
 
 Group By:
 {
-  "skill": "group_by",
+  "skill": "aggregation",
   "group_column": "category",
   "value_column": "revenue",
-  "aggregation": "sum"
+  "metric": "sum"
 }
 Statistics:
 {
@@ -51,7 +51,7 @@ Statistics:
 
 Data Quality:
 {
-  "skill": "data_quality"
+  "skill": "quality"
 }
 
 
